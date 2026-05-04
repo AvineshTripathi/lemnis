@@ -1,0 +1,28 @@
+# Binary output
+bin/
+main
+worker
+server
+
+# Dependencies
+vendor/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Lemnis Specific
+.latest_workflow_id
+.timeline_output
+scratch/
+.env
+
+# Go specifics
+*.test
+*.out
+*.prof
